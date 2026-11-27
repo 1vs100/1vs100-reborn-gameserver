@@ -26,7 +26,7 @@ expression: "format!(\"1317:\\n{reply}\\n1149:\\n{retail}\")"
 <InstallSizeInKB>0</InstallSizeInKB>
 <Priority>0</Priority>
 <MarketplaceMediaType>0</MarketplaceMediaType>
-<MarketplaceContentId>988237803712CB87513237A914D367C6AAEE2410</MarketplaceContentId>
+<MarketplaceContentId>2D23F392B51E38B1A93FA1E1B9FAE7B2C5DBBD6D</MarketplaceContentId>
 <Name>1 vs 100 Launch</Name>
 </Package>
 <Package>
@@ -36,7 +36,7 @@ expression: "format!(\"1317:\\n{reply}\\n1149:\\n{retail}\")"
 <InstallSizeInKB>0</InstallSizeInKB>
 <Priority>2</Priority>
 <MarketplaceMediaType>0</MarketplaceMediaType>
-<MarketplaceContentId>77205BC1241C708A8A10B7303AF90E5EDD0286B1</MarketplaceContentId>
+<MarketplaceContentId>7BEC809CCC282E8C9D18EFAD8F4407AA6204DFC8</MarketplaceContentId>
 <Name>1 vs 100 Show</Name>
 </Package>
 <Package>
@@ -83,7 +83,7 @@ expression: "format!(\"1317:\\n{reply}\\n1149:\\n{retail}\")"
 <InstallSizeInKB>0</InstallSizeInKB>
 <Priority>0</Priority>
 <MarketplaceMediaType>18</MarketplaceMediaType>
-<MarketplaceContentId>988237803712CB87513237A914D367C6AAEE2410</MarketplaceContentId>
+<MarketplaceContentId>2D23F392B51E38B1A93FA1E1B9FAE7B2C5DBBD6D</MarketplaceContentId>
 </Package>
       <Package>
 <MarketplaceOfferId>00000000-0000-0000-0000-000000000000</MarketplaceOfferId>
@@ -92,7 +92,7 @@ expression: "format!(\"1317:\\n{reply}\\n1149:\\n{retail}\")"
 <InstallSizeInKB>0</InstallSizeInKB>
 <Priority>2</Priority>
 <MarketplaceMediaType>18</MarketplaceMediaType>
-<MarketplaceContentId>77205BC1241C708A8A10B7303AF90E5EDD0286B1</MarketplaceContentId>
+<MarketplaceContentId>7BEC809CCC282E8C9D18EFAD8F4407AA6204DFC8</MarketplaceContentId>
 </Package>
       <Package>
 <MarketplaceOfferId>00000000-0000-0000-0000-000000000000</MarketplaceOfferId>
@@ -131,7 +131,7 @@ expression: "format!(\"1317:\\n{reply}\\n1149:\\n{retail}\")"
 <InstallSizeInKB>0</InstallSizeInKB>
 <Priority>0</Priority>
 <MarketplaceMediaType>18</MarketplaceMediaType>
-<MarketplaceContentId>988237803712CB87513237A914D367C6AAEE2410</MarketplaceContentId>
+<MarketplaceContentId>2D23F392B51E38B1A93FA1E1B9FAE7B2C5DBBD6D</MarketplaceContentId>
 </Package>
       <Package>
 <MarketplaceOfferId>00000000-0000-0000-0000-000000000000</MarketplaceOfferId>
@@ -140,7 +140,7 @@ expression: "format!(\"1317:\\n{reply}\\n1149:\\n{retail}\")"
 <InstallSizeInKB>0</InstallSizeInKB>
 <Priority>2</Priority>
 <MarketplaceMediaType>18</MarketplaceMediaType>
-<MarketplaceContentId>77205BC1241C708A8A10B7303AF90E5EDD0286B1</MarketplaceContentId>
+<MarketplaceContentId>7BEC809CCC282E8C9D18EFAD8F4407AA6204DFC8</MarketplaceContentId>
 </Package>
       <Package>
 <MarketplaceOfferId>00000000-0000-0000-0000-000000000000</MarketplaceOfferId>
